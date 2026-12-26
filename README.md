@@ -43,5 +43,8 @@ The project focuses on analyzing patient records, appointments, admissions, bill
 ## Note
 This project uses sample practice data for learning and portfolio purposes. It does not contain real patient records.
 
+## Power BI Dashboard
+![Hospital Dashboard](Screenshot.png)
+
 ## Author
 Nilam Khedekar
