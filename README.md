@@ -46,5 +46,10 @@ This project uses sample practice data for learning and portfolio purposes. It d
 ## Power BI Dashboard
 ![Hospital Dashboard](Screenshot.png)
 
+## Project Documentation
+- [Download PDF Documentation](Hospital_Management_System_Final_Project_Documentation.pdf)
+
+Prepared by: Nilam Khedekar
+
 ## Author
 Nilam Khedekar
